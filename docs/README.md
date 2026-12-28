@@ -33,6 +33,9 @@ docker-compose --env-file .env -f docker-compose.prod.yml up -d --build   # prod
 Detalle de deploy (DNS, Traefik, variables de entorno) en `docs/ops/deploy.md` y
 `docs/ops/quick-start.md`.
 
+Cómo se piden y aplican cambios cuando Moisés trabaja vía su Chief of Staff (Hermes) en vez de
+tocar el código directo: `docs/ops/ai-workflow.md`.
+
 ## Estado y contexto
 
 - Estado actual, en 30 segundos: `STATUS.md` (raíz del repo)
